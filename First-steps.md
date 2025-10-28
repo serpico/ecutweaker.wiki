@@ -29,9 +29,9 @@ On some phones you need to switch the display from portrait to landscape for som
 
 ### Reload button
 
-If you briefly tap on the reload button, a snapshot of the current values of the parameters will be "freezed" and displayed
+If you briefly tap on the reload button, a snapshot of the current values of the parameters will be "freezed" and displayed ( behavior similar to the green "refresh once" button on dd4all top toolbar. )
 
-If you double tap ( or long tap ? ) the reload button, the current values of the parameters will constantly be refreshed and displayed on the screen  
+If you double tap ( or long tap ? ) the reload button, the current values of the parameters will constantly be refreshed and displayed on the screen ( behavior similar to the blue "auto refresh" button on dd4all top toolbar. )
 
 ### Folder button
 
