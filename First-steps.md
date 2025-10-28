@@ -17,7 +17,7 @@ Choose the module you want to connect to ( Engine Control Module, ..., etc )
 
 Choose the software ( EDC16C36 - YC1 ( Diag On Can )_F9Q816_F9Q818, etc )
 
-Choose the screen category you want to pick your visualization screen from
+Choose the screen category you want to pick your visualization screen from ( Ecrans APV - Usine , Ecrans FAP, Ecran Flottes )
 
 Choose the specific screen you want to display
 
